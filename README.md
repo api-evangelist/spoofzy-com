@@ -64,5 +64,135 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Spoofzy Image and Video Processing API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://spoofzy.com/api
+Spoofzy provides a REST API for batch image and video processing, offering tools to generate multiple variants, clean metadata, and manage saved workflows. It supports scoped keys, signed uploads, and asynchronous job results, enabling developers to integrate advanced media manipulation into their applications. The platform includes features such as video studio, AI retake, metadata privacy, and a range of AI‑powered content tools.
+
+**Areas:** Image Processing · Video Processing · API · Developer Tools · AI · Content Spoofing
+
+## Spoofzy Image and Video Processing API on APIs.io
+
+Everything profiled for Spoofzy Image and Video Processing API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spoofzy-com/](https://apis.io/providers/spoofzy-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Spoofzy Image and Video Processing API Automation Runs API](https://apis.io/apis/spoofzy-com/spoofzy-com-automation-runs-api/) — The Automation Runs API from Spoofzy Image and Video Processing API, for automation runs.
+- [Spoofzy Image and Video Processing API Automations API](https://apis.io/apis/spoofzy-com/spoofzy-com-automations-api/) — The Automations API from Spoofzy Image and Video Processing API, for automations.
+- [Spoofzy Image and Video Processing API Capabilities API](https://apis.io/apis/spoofzy-com/spoofzy-com-capabilities-api/) — The Capabilities API from Spoofzy Image and Video Processing API, for capabilities.
+- [Spoofzy Image and Video Processing API Caption Copy API](https://apis.io/apis/spoofzy-com/spoofzy-com-caption-copy-api/) — The Caption Copy API from Spoofzy Image and Video Processing API, for caption copy.
+- [Spoofzy Image and Video Processing API Chains API](https://apis.io/apis/spoofzy-com/spoofzy-com-chains-api/) — The Chains API from Spoofzy Image and Video Processing API, for chains.
+- [Spoofzy Image and Video Processing API Jobs API](https://apis.io/apis/spoofzy-com/spoofzy-com-jobs-api/) — The Jobs API from Spoofzy Image and Video Processing API, for jobs.
+- [Spoofzy Image and Video Processing API Layouts API](https://apis.io/apis/spoofzy-com/spoofzy-com-layouts-api/) — The Layouts API from Spoofzy Image and Video Processing API, for layouts.
+- [Spoofzy Image and Video Processing API Logo Uploads API](https://apis.io/apis/spoofzy-com/spoofzy-com-logo-uploads-api/) — The Logo Uploads API from Spoofzy Image and Video Processing API, for logo uploads.
+- [Spoofzy Image and Video Processing API Logos API](https://apis.io/apis/spoofzy-com/spoofzy-com-logos-api/) — The Logos API from Spoofzy Image and Video Processing API, for logos.
+- [Spoofzy Image and Video Processing API Masters API](https://apis.io/apis/spoofzy-com/spoofzy-com-masters-api/) — The Masters API from Spoofzy Image and Video Processing API, for masters.
+- [Spoofzy Image and Video Processing API Schedules API](https://apis.io/apis/spoofzy-com/spoofzy-com-schedules-api/) — The Schedules API from Spoofzy Image and Video Processing API, for schedules.
+- [Spoofzy Image and Video Processing API Text Removal API](https://apis.io/apis/spoofzy-com/spoofzy-com-text-removal-api/) — The Text Removal API from Spoofzy Image and Video Processing API, for text removal.
+- [Spoofzy Image and Video Processing API Uploads API](https://apis.io/apis/spoofzy-com/spoofzy-com-uploads-api/) — The Uploads API from Spoofzy Image and Video Processing API, for uploads.
+- [Spoofzy Image and Video Processing API Voice Uploads API](https://apis.io/apis/spoofzy-com/spoofzy-com-voice-uploads-api/) — The Voice Uploads API from Spoofzy Image and Video Processing API, for voice uploads.
+- [Spoofzy Image and Video Processing API Voices API](https://apis.io/apis/spoofzy-com/spoofzy-com-voices-api/) — The Voices API from Spoofzy Image and Video Processing API, for voices.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Spoofzy Image and Video Processing API Agentic Access](https://apis.io/agentic-access/spoofzy-com/spoofzy-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Spoofzy Com Context](https://apis.io/jsonld/spoofzy-com/spoofzy-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Spoofzy Image and Video Processing API API Rules](https://apis.io/rules/spoofzy-com/spoofzy-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Spoofzy Image and Video Processing API Authentication](https://apis.io/security/spoofzy-com/spoofzy-com-authentication/)
+- [Spoofzy Image and Video Processing API Domain Security](https://apis.io/security/spoofzy-com/spoofzy-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Spoofzy Image and Video Processing API Plans Pricing](https://apis.io/plans/spoofzy-com/spoofzy-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://spoofzy.com)
+- [Documentation](https://api.spoofzy.com/api/reference)
+- [Getting started](https://spoofzy.com/video-image-spoofer-claude-mcp)
+- [Pricing](https://spoofzy.com/pricing)
+- [Blog](https://spoofzy.com/blog)
+- [Terms of service](https://spoofzy.com/terms-of-service)
+- [Privacy policy](https://spoofzy.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 49.4** — developing · rubric 0.30.0 · scored 2026-12-12
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 55.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 40.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/spoofzy-com/](https://apis.io/providers/spoofzy-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Spoofzy Image and Video Processing API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/spoofzy-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
